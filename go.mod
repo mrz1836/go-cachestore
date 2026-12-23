@@ -4,10 +4,10 @@ go 1.26.0
 
 require (
 	github.com/alicebob/miniredis/v2 v2.41.0
-	github.com/coocood/freecache v1.2.7
+	github.com/coocood/freecache v1.2.8
 	github.com/gomodule/redigo v1.9.3
-	github.com/mrz1836/go-cache v1.2.5
-	github.com/mrz1836/go-logger v1.0.7
+	github.com/mrz1836/go-cache v1.2.6
+	github.com/mrz1836/go-logger v1.0.8
 	github.com/newrelic/go-agent/v3 v3.46.0
 	github.com/pkg/errors v0.9.1
 	github.com/rafaeljusto/redigomock v2.4.0+incompatible
