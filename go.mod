@@ -8,7 +8,7 @@ require (
 	github.com/gomodule/redigo v1.9.3
 	github.com/mrz1836/go-cache v1.2.6
 	github.com/mrz1836/go-logger v1.0.8
-	github.com/newrelic/go-agent/v3 v3.46.0
+	github.com/newrelic/go-agent/v3 v3.47.0
 	github.com/pkg/errors v0.9.1
 	github.com/rafaeljusto/redigomock v2.4.0+incompatible
 	github.com/stretchr/testify v1.12.1
